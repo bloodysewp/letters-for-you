@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Letters for You</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="intro">
+        <p class="eyebrow">A COLLECTION OF PERSONAL LETTERS</p>
+
+        <h1>Letters for You</h1>
+
+        <div class="ornament">✦ ❧ ✦</div>
+
+        <p class="subtitle">
+           Happy New Year! I'm so thankful for all of you.
+        </p>
+
+        <p class="instruction">
+            Choose your envelope below.
+        </p>
+    </header>
+
+    <main>
+        <section class="envelope-collection">
+
+            <div class="envelope-row">
+                <div class="envelope" data-name="Cadmiel">
+                    <div class="wax-seal">C</div>
+                    <span>Cadmiel</span>
+                </div>
+            </div>
+
+            <div class="envelope-row">
+                <div class="envelope" data-name="Rodaina">
+                    <div class="wax-seal">R</div>
+                    <span>Rodaina</span>
+                </div>
+
+                <div class="envelope" data-name="Yasser">
+                    <div class="wax-seal">Y</div>
+                    <span>Yasser</span>
+                </div>
+            </div>
+
+            <div class="envelope-row">
+                <div class="envelope" data-name="Celena">
+                    <div class="wax-seal">C</div>
+                    <span>Celena</span>
+                </div>
+
+                <div class="envelope" data-name="Alex">
+                    <div class="wax-seal">A</div>
+                    <span>Alex</span>
+                </div>
+
+                <div class="envelope" data-name="Amani">
+                    <div class="wax-seal">A</div>
+                    <span>Amani</span>
+                </div>
+            </div>
+
+            <div class="envelope-row">
+                <div class="envelope" data-name="Reno">
+                    <div class="wax-seal">R</div>
+                    <span>Reno</span>
+                </div>
+
+                <div class="envelope" data-name="Maryam">
+                    <div class="wax-seal">M</div>
+                    <span>Maryam</span>
+                </div>
+
+                <div class="envelope" data-name="Mariyam">
+                    <div class="wax-seal">M</div>
+                    <span>Mariyam</span>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>From the bottom of my heart.</p>
+        <span>❧</span>
+    </footer>
+<div class="letter-overlay" id="letterOverlay">
+
+    <div class="password-paper" id="passwordScreen">
+
+        <button class="close-letter" id="closeLetter">×</button>
+
+        <p class="letter-eyebrow">SEALED WITH LOVE</p>
+
+        <div class="letter-decoration">❧</div>
+
+        <h2 id="passwordTitle">A letter awaits you.</h2>
+
+        <p class="password-description">
+            This letter is meant for you alone.
+        </p>
+
+        <input
+            type="password"
+            id="passwordInput"
+            placeholder="Enter your password"
+        >
+
+        <button id="unlockButton">Open my letter</button>
+
+        <p id="passwordError"></p>
+
+    </div>
+
+    <div class="letter-paper" id="letterScreen" style="display: none;">
+
+        <button class="close-letter" id="closeLetterInside">×</button>
+
+        <p class="letter-eyebrow">A LETTER WRITTEN JUST FOR YOU</p>
+
+        <h2 id="letterTitle"></h2>
+
+        <div class="letter-decoration">❧</div>
+
+        <p id="letterMessage"></p>
+
+        <p class="letter-signature">With love, Judy ♡</p>
+
+    </div>
+
+</div>
+    <div class="letter-paper">
+        <button class="close-letter" id="closeLetter">×</button>
+
+        <p class="letter-eyebrow">A LETTER WRITTEN JUST FOR YOU</p>
+
+        <h2 id="letterTitle"></h2>
+
+        <div class="letter-decoration">❧</div>
+
+        <p id="letterMessage">
+            Your personal letter will go here.
+        </p>
+
+        <p class="letter-signature">With love, Judy ♡</p>
+    </div>
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>
